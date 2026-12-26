@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260">
+<rect width="660" height="260" rx="16" fill="#102538"/>
+<g stroke="#56e1ca" stroke-width="3" fill="none">
+<path d="M120 46H260M120 70H260M120 210H260M390 70H580M390 198H540"/>
+<path d="M460 70V114L202 156V186H260M500 198V162L170 116V94H260" stroke="#ffbe77" stroke-dasharray="10 5"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="1s" repeatCount="indefinite"/></path>
+<path d="M260 30H334a40 40 0 0 1 0 80H260ZM260 164H340a34 34 0 0 1 0 68H260Z"/>
+<circle cx="382" cy="70" r="8"/><circle cx="382" cy="198" r="8"/>
+</g><g font-family="monospace" font-size="18" fill="#edf7fc"><text x="18" y="51">2 · /S1</text><text x="18" y="78">3 · /S2</text><text x="18" y="216">1 · /R</text><text x="288" y="76">NAND</text><text x="288" y="204">NAND</text><text x="584" y="76">4 · Q</text><text x="550" y="204">B</text></g></svg>
