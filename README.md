@@ -61,3 +61,9 @@ vectors.js 每行数据的前十位依次对应 1、2、3、5、6、10、11、12
 安装 Node.js 后运行 **node test.cjs**。预期结果为 52 组向量、208 个输出全部一致。运行 **node test-intro.cjs** 可核对入门演示的 10 个场景、第二路的 52 组向量和字幕时间。只检查稳态逻辑，未覆盖仪器调用、传播延时或实物电气指标。
 
 参考 [Renesas HD74LS279 数据手册 Rev.4.00](https://www.renesas.com/en/document/dst/hd74ls279-datasheet)。原始课堂文档及设备代码未随项目分发。
+
+## 74LS279 锁存故障定位
+
+双击 [diagnose.html](diagnose.html)，保留同目录的 `diagnose.js`。还需保留同目录的 vectors.js。沿用 52 组输入，把正常情况、6 个置位输入失效和 8 个恒定输出逐一回放。6 脚置位失效与 7 脚恒低的输出序列相同，15 脚置位失效与 13 脚恒低也一样。候选只在这些模型中成立，不能代替实际测量。
+
+运行 `node test-diagnose.cjs` 复现检查，无需安装依赖。
